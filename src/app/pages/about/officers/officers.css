@@ -1,0 +1,43 @@
+.persons-container {
+  width: 100%;
+  overflow-x: auto; /* enables horizontal scroll on small screens */
+  margin-top: 20px;
+}
+.table-header {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #006400; /* deep green theme */
+  border-left: 5px solid #006400;
+  padding-left: 10px;
+}
+
+.persons-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+}
+
+.persons-table th, 
+.persons-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.persons-table th {
+  background-color: #006400; /* deep green like your theme */
+  color: white;
+}
+
+.persons-table tr:hover {
+  background-color: #f2f2f2;
+  transition: 0.3s;
+}
+
+.person-photo {
+  width: 50px;
+  height: 50px;
+  border-radius: 6px;
+  object-fit: cover;
+}

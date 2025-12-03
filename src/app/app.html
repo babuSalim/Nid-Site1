@@ -1,0 +1,204 @@
+<div class="layout-container">
+    
+  <!-- FIXED TOP NAVBAR -->
+  <nav class="navbar navbar-expand-md navbar-light bg-light fixed-top shadow-sm">
+    <div class="container-fluid">
+
+      <!-- Brand -->
+      <!--
+      <a class="navbar-brand">
+        <img src="logo.png" alt="Logo" height="40" class="me-2">
+        <div class="brand-text d-flex flex-column">
+    <span class="brand-title">National Identity Registration Wing</span>
+    <span class="brand-subtitle">Election Commission Secretariat</span>
+  </div>
+      </a>
+      -->
+      
+      <a class="navbar-brand d-flex align-items-center" routerLink="/">
+  <img src="logo.png" alt="Logo" class="me-2 logo-img">
+
+  <span class="brand-text">
+    <span class="brand-title">National Identity Registration Wing</span>
+    <span class="brand-subtitle">Election Commission Secretariat</span>
+  </span>
+</a>
+
+      <!-- Mobile Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNav" aria-controls="navbarNav"
+        aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Navbar Menu -->
+      <div class="collapse navbar-collapse justify-content-center" id="navbarNav">
+        <ul class="navbar-nav">
+
+          <li class="nav-item">
+            <a routerLink="/home" class="nav-link" routerLinkActive="active">Home</a>
+          </li>
+
+          <!-- About Dropdown -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button">About</a>
+            <ul class="dropdown-menu">
+              <li><a routerLink="/about/nid" class="dropdown-item">NIDW</a></li>
+              <li><a routerLink="/about/officers" class="dropdown-item">Officers List</a></li>
+              <li><a routerLink="/about/enroll_nid" class="dropdown-item">Enroll & Obtaining NID</a></li>
+              <li><a routerLink="/about/nid_verification" class="dropdown-item">NID Verification</a></li>
+              <li><a routerLink="/about/voter_reg_progress" class="dropdown-item">Voter Registration Progress</a></li>
+            </ul>
+          </li>
+
+          
+          <!-- Projects Menu-->
+        <li class="nav-item dropdown" id="aboutDropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button">
+            Projects
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a routerLink="/project/perp" class="dropdown-item">IDEA (Phase-2)</a></li>
+            <li><a routerLink="/project/perp" class="dropdown-item">PERP</a></li>
+            <li><a routerLink="/project/finidc" class="dropdown-item">FINIDC</a></li>
+          </ul>
+        </li>
+        
+        <!-- Laws Menu-->
+        <li class="nav-item dropdown" id="aboutDropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button">
+            Laws
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a routerLink="/laws/lawsandrules" class="dropdown-item">Laws and Rules for NID Correction</a></li>
+            <li><a routerLink="/laws/penalties" class="dropdown-item">Offences and Penalties</a></li>
+            <li><a routerLink="/laws/nidlaw" class="dropdown-item">NID Law</a></li>
+          </ul>
+        </li>
+
+        <!-- Services Menu-->
+        <li class="nav-item dropdown" id="aboutDropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button">
+            Services
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+            <li><a routerLink="/services/validity" class="dropdown-item">Validity of NID and Re-Registration</a></li>
+            <li><a routerLink="/services/amendment" class="dropdown-item">Amendment of NID</a></li>
+            <li><a routerLink="/services/receivingservices" class="dropdown-item">Use of NID in Receiving Certain Services</a></li>
+            <li><a routerLink="/services/duplicatenid" class="dropdown-item">Isuance of Duplicate NID</a></li>
+          </ul>
+        </li>
+
+        <!-- Download Menu-->
+        <li class="nav-item">
+          <a routerLink="/download" class="nav-link" routerLinkActive="active">Download</a>
+        </li>
+
+        <!-- FAQ Menu-->
+        <li class="nav-item">
+          <a routerLink="/faq" class="nav-link" routerLinkActive="active">FAQ</a>
+        </li>
+        <!-- Contact Us Menu-->
+        <li class="nav-item">
+          <a routerLink="/connect" class="nav-link" routerLinkActive="active">Contact Us</a>
+        </li>
+
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN (under navbar) -->
+  <div class="content-row container-fluid">
+    <div class="row g-0">
+
+      <!-- LEFT SIDEBAR -->
+      <aside class="col-12 col-md-2 bg-light border-end p-3 lsideBar">
+        
+        <div>
+      <h6>NID Services</h6>
+      <ul class="list-unstyled">
+        <li><a href="https://services.nidw.gov.bd" target="_blank" class="text-decoration-none d-block py-1">NID Online Services</a></li>
+        <li><a href="https://services.nidw.gov.bd/nid-pub/card-status" target="_blank" class="text-decoration-none d-block py-1">Smart Card Status</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">প্রবাসী নতুন ভোটার নির্দেশনা</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">স্মার্ট জাতীয় পরিচয়পত্র বিতরণ তথ্য</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">ভোট কেন্দ্রের তথ্য</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">এনআইডি সংশোধনের প্রকাশিত গেজেট</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">ডাচ্-বাংলা ব্যাংকের মাধ্যমে NID-এর ফি প্রদানের নিয়মাবলী</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">বিকাশ এর মাধ্যমে NID-এর ফি প্রদানের নিয়মাবলী</a></li>
+      </ul>
+      </div>
+
+      <a routerLink="/home" class="sidebar-image-link d-block mb-3">
+          <img src="new_voter.png" class="img-fluid" alt="Expatriate Voter">
+      </a>
+      
+      <a routerLink="/home" class="sidebar-image-link d-block mb-3">
+        <img src="nid_varification_app.jpg" class="img-fluid" alt="Expatriate Voter">
+      </a>
+
+      <a routerLink="/home" class="sidebar-image-link d-block mb-3">
+        <img src="nid_wallet_app.jpg" class="img-fluid" alt="Expatriate Voter">
+      </a>
+
+      <h6>Gallery</h6>
+      <ul class="list-unstyled">
+        <li><a href="#" class="text-decoration-none d-block py-1">Photo Gallery</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">Video Gallery</a></li>
+      </ul>
+
+      <a routerLink="/home" class="sidebar-image-link d-block mb-3">
+        <img src="webmail.jpg" class="img-fluid" alt="Expatriate Voter">
+      </a>
+      </aside>
+
+      <!-- MAIN -->
+      <main class="col-12 col-md-8 p-4">
+        <router-outlet></router-outlet>
+      </main>
+
+      <!-- RIGHT SIDEBAR -->
+      <aside class="col-12 col-md-2 bg-light p-3 border-start rsideBar">
+        <h6>Notices & Circulars</h6>
+      <ul class="list-unstyled">
+        <li><a href="#" class="text-decoration-none d-block py-1">Notice Board</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">Tender Notices</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">Circulars</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">Recruitement</a></li>
+      </ul>
+
+      <h6>Election Commission</h6>
+      <ul class="list-unstyled">
+        <li><a href="#" class="text-decoration-none d-block py-1">ECS</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">IDEA-2 Project</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">Dhaka Upazila/Thana Election Offices</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">All the 514 Upazila/Thana Election Offices</a></li>
+      </ul>
+
+
+      <h6>Quick Links</h6>
+      <ul class="list-unstyled">
+        <li><a href="#" class="text-decoration-none d-block py-1">Election Commission Secretariat</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">Office of Birth & Death Registration</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">IEC (Afghanistan)</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">EC (Bhutan)</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">EC (Maldives)</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">EC (Nepal)</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">EC (India)</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">EC (Pakistan)</a></li>
+        <li><a href="#" class="text-decoration-none d-block py-1">EC (Srilanka)</a></li>
+      </ul>
+      
+      
+      </aside>
+
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-primary text-white text-center py-2">
+    Copyright © 2026 National ID Wing. All Rights Reserved.
+  </footer>
+
+</div>

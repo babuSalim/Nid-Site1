@@ -1,0 +1,155 @@
+/* Ensure content starts BELOW navbar */
+.content-row {
+  margin-top: 60px; /* height of navbar */
+}
+
+/* Navbar drop-down on hover */
+.nav-item.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+/* Fix overlapping issues */
+.navbar {
+  z-index: 2000;
+}
+.navbar-nav .nav-link, .navbar-nav .dropdown-item {
+  transition: background-color 0.7s ease; 
+}
+
+.navbar-nav .nav-link.active {
+  font-weight: bold;
+  background-color: #006400;
+  color: #fff;
+  border-radius: 5px;
+}
+
+.navbar-nav .nav-link:hover {
+  background-color: #006400; 
+  color: #fff;
+  border-radius: 0.4vw; /* optional smoothing */
+}
+
+.navbar-nav .dropdown-item:hover {
+  background-color: #228B22; 
+  color: #fff;
+}
+
+/*Title and Subtitle*/
+.logo-img {
+  height: 40px;
+  width: auto;
+}
+
+
+/*
+.brand-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #006400;
+}
+
+.brand-subtitle {
+  font-size: 0.75rem;
+  line-height: 1.1;
+  opacity: 0.8; /* lighter look */
+  /*color: #DC143C;
+}*/
+
+.brand-text span {
+  display: block;     /* makes title + subtitle appear on two lines */
+}
+
+.brand-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.1;
+  color: #006400;
+}
+
+.brand-subtitle {
+  font-size: 0.80rem;
+  opacity: 0.85;
+  line-height: 1.1;
+  color: rgb(200,0,0);
+}
+
+/* prevent vertical stretching */
+.navbar-brand {
+  display: flex;
+  align-items: center;
+}
+/* Sidebars hidden on mobile */
+@media (max-width: 767px) {
+  .logo-img {
+    height: 28px;   /* smaller logo on mobile */
+  }
+.brand-title {
+  display: none;
+  font-size: 0.75rem;
+}
+
+.brand-subtitle {
+  display: none;
+  font-size: 0.65rem;
+}
+
+}
+
+@media (max-width: 480px) {
+  .logo-img {
+    height: 22px;   /* extra small logo for very small screens */
+  }
+  .brand-text
+  {
+    display: none;
+  }
+}
+
+aside h6 {
+  font-weight: 600;
+}
+/* Center navbar items */
+.navbar-nav {
+  gap: 3px;
+}
+
+.content-row.container-fluid {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+main {
+  /*background-color: #f8f9fa;*/
+    background-color: rgba(255, 255, 255, 1);
+}
+.lsideBar h6, .rsideBar h6 {
+    padding-bottom: 3px;;
+    border-bottom: 1.5px solid #adb5bd;
+    
+}
+.lsideBar a, .rsideBar a {
+    color: #333 !important;   /* deep grey */
+    font-size: 0.9rem;
+    transition: background-color 0.6s ease; 
+}
+.lsideBar a:hover, .rsideBar a:hover {
+    color: #fff !important;
+    background-color: #006400;
+    /*text-align: center;*/
+    padding-left: 0.3vw;
+    border-radius: 3px;
+}
+.lsideBar a.active, .rsideBar a.active {
+    font-weight: 600;
+    color: #000 !important;
+}
+
+
+
+footer {
+  background-color: #0B6623 !important; /* Deep green */
+}
+
+
+
