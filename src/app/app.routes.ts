@@ -19,6 +19,15 @@ import { Contact } from './pages/contact/contact';
 
 import { Download } from './pages/download/download';
 
+//right sidebar
+import { NoticeBoard } from './pages/notice-board/notice-board';
+import { TenderNotices } from './pages/tender-notices/tender-notices';
+import { Circulars } from './pages/circulars/circulars';
+import { Recruitments } from './pages/recruitments/recruitments';
+import { IdeaProject } from './pages/idea-project/idea-project';
+
+
+
 //import { PrivacyComponent } from './pages/privacy/privacy.component';
 
 export const routes: Routes = [
@@ -48,6 +57,14 @@ export const routes: Routes = [
   { path: 'faq', component: FAQ },
   
   { path: 'connect', component: Contact },
+
+
+  //right sidebar
+  { path: 'notices', component: NoticeBoard },
+  { path: 'tenders', component:TenderNotices },
+  { path: 'circulars', component:Circulars },
+  { path: 'recruitments', component:Recruitments },
+  { path: 'idea', component:IdeaProject },
 
   //{ path: 'privacy', component: PrivacyComponent },
   { path: '**', redirectTo: '' }                 // wildcard redirect

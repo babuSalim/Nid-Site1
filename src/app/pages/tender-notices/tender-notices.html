@@ -1,0 +1,31 @@
+
+<h2>Tender Notices</h2>
+
+<table class="table table-bordered table-striped">
+  <thead>
+    <tr>
+      <th>Serial</th>
+      <th>Title</th>
+      <th>Posted On</th>
+    </tr>
+  </thead>
+
+ <tbody>
+    @for (tender of tenders; track tender.id) {
+      <tr>
+        <td>{{ $index + 1 }}</td>
+
+        <td>
+          <a [href]="'http://localhost:5000/uploads/' + tender.pdf_file" 
+             target="_blank" 
+             download>
+            {{ tender.title }}
+          </a>
+        </td>
+
+        <td>{{ tender.posted_on | date:'medium' }}</td>
+      </tr>
+    }
+  </tbody>
+
+</table>
