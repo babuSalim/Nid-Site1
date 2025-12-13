@@ -2,8 +2,30 @@ const express = require("express");
 const mysql = require("mysql2");
 const cors = require("cors");
 const path = require("path");
+const multer = require("multer");
 
 const app = express();
+
+const storage = multer.diskStorage({
+    destination: (req, file, cb) => cb(null, "uploads/"),
+    filename: (req, file, cb) => cb(null, Date.now() + "-" + file.originalname)
+});
+
+const upload = multer({ storage: storage });
+
+app.post("/add-notice", upload.single("pdf"), (req, res) => {
+    const { title, description, notice_type } = req.body;
+    const pdf_file = req.file ? req.file.filename : null;
+
+    const sql = "INSERT INTO notices (title, description, notice_type, pdf_file) VALUES (?, ?, ?, ?)";
+    db.query(sql, [title, description, notice_type, pdf_file], (err, result) => {
+        if (err) return res.status(500).json(err);
+        res.json({ message: "Notice added successfully!" });
+    });
+});
+
+
+
 app.use(cors());
 app.use(express.json());
 

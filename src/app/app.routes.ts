@@ -27,6 +27,10 @@ import { Recruitments } from './pages/recruitments/recruitments';
 import { IdeaProject } from './pages/idea-project/idea-project';
 
 
+//Administration: Notice Upload
+import { NoticeAdd } from './pages/notice-add/notice-add';
+
+
 
 //import { PrivacyComponent } from './pages/privacy/privacy.component';
 
@@ -65,6 +69,9 @@ export const routes: Routes = [
   { path: 'circulars', component:Circulars },
   { path: 'recruitments', component:Recruitments },
   { path: 'idea', component:IdeaProject },
+
+  //Administration: Notice Upload
+  { path: 'notices-add', component:NoticeAdd },
 
   //{ path: 'privacy', component: PrivacyComponent },
   { path: '**', redirectTo: '' }                 // wildcard redirect

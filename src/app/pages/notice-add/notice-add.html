@@ -1,0 +1,38 @@
+
+<div class="container mt-4">
+
+  <h3>Add New Notice</h3>
+
+  <form [formGroup]="noticeForm" (ngSubmit)="submitForm()">
+
+    <div>
+      <label>Title:</label>
+      <input type="text" formControlName="title" class="form-control">
+    </div>
+
+    <div class="mt-2">
+      <label>Description:</label>
+      <textarea formControlName="description" class="form-control"></textarea>
+    </div>
+
+
+    <div class="mt-2">
+      <label>Notice Type:</label>
+      <select formControlName="notice_type" class="form-control">
+        <option value="notice">Notice</option>
+        <option value="tender">Tender</option>
+        <option value="circular">Circular</option>
+        <option value="recruitment">Recruitment</option>
+      </select>
+    </div>
+
+    <div class="mt-2">
+      <label>Upload PDF:</label>
+      <input type="file" (change)="onFileChange($event)" accept="application/pdf">
+    </div>
+
+    <button class="btn btn-primary mt-3" type="submit">Submit</button>
+
+  </form>
+</div>
+

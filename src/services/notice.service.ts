@@ -15,4 +15,9 @@ export class NoticeService {
   getNotices(): Observable<any[]> {
     return this.http.get<any[]>(this.apiUrlNotices);
   }
+
+  addNotice(formData: any) {
+  return this.http.post("http://localhost:5000/add-notice", formData);
+}
+
 }
